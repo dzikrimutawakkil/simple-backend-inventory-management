@@ -1,0 +1,16 @@
+# Dependencies (e.g., for Node.js, Go, or Java)
+/node_modules
+/vendor
+/build
+
+# Environment variables - NEVER commit these!
+.env
+.env.*
+!.env.example
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
